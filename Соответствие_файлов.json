@@ -1,0 +1,174 @@
+[
+  {
+    "lab": 1,
+    "title": "Технологии Python",
+    "original_lab": 1,
+    "source_notebook": "/home/nik/Desktop/AILabs/notebooks/lab01.ipynb",
+    "notebook": "/home/nik/Desktop/Нейронные_сети_и_МО/Лабораторные_работы/Lab_01/Ноутбуки/lab01.ipynb",
+    "source_sha256": "7f929e46ae3f61d34fcf2d1269f4348eb2e1e2fc0b4fa647c5c247438366a392",
+    "notebook_sha256": "6bf9786c90a267bbe18c9bca7aab54dbc486b8d05ac55ac1a70be1e8761cdcc8",
+    "source_report": "/home/nik/Desktop/Нейронные_сети_и_МО/Отчёты/docx/Лаб_01_Мальцев.docx",
+    "report": "/home/nik/Desktop/Нейронные_сети_и_МО/Лабораторные_работы/Lab_01/Отчет/Лаб_01_Мальцев.docx",
+    "report_sha256": "9b3302a513611e070523390189a3a9462b6c5935a2ca0fb86390182f3e90dc37",
+    "script": null,
+    "data_project": "/home/nik/Desktop/AILabs",
+    "changed_code_cells": [
+      5
+    ]
+  },
+  {
+    "lab": 2,
+    "title": "Библиотеки Data Science",
+    "original_lab": null,
+    "source_notebook": "/home/nik/Desktop/Нейронные_сети_и_МО/Практика/notebooks/lab02.ipynb",
+    "notebook": "/home/nik/Desktop/Нейронные_сети_и_МО/Лабораторные_работы/Lab_02/Ноутбуки/lab02.ipynb",
+    "source_sha256": "3a77209d0e6b7c171f9b08cba3182ee12ea18b224eb66df73dda681eac818cac",
+    "notebook_sha256": "6ab5e425b3d29eb89f47ef7d8386687c8d3d094027ef2e6c00619b7f1e324dcb",
+    "source_report": "/home/nik/Desktop/Нейронные_сети_и_МО/Отчёты/docx/Лаб_02_Мальцев.docx",
+    "report": "/home/nik/Desktop/Нейронные_сети_и_МО/Лабораторные_работы/Lab_02/Отчет/Лаб_02_Мальцев.docx",
+    "report_sha256": "8bf5e1c54de9acdc9131c34e076a651f9b969b0f1ed30d953212af38f82ba842",
+    "script": "/home/nik/Desktop/Нейронные_сети_и_МО/Лабораторные_работы/Lab_02/Ноутбуки/lab02.py",
+    "data_project": "/home/nik/Desktop/Нейронные_сети_и_МО/Практика",
+    "changed_code_cells": [
+      1,
+      2
+    ]
+  },
+  {
+    "lab": 3,
+    "title": "Первичный анализ данных",
+    "original_lab": 2,
+    "source_notebook": "/home/nik/Desktop/AILabs/notebooks/lab02.ipynb",
+    "notebook": "/home/nik/Desktop/Нейронные_сети_и_МО/Лабораторные_работы/Lab_03/Ноутбуки/lab03.ipynb",
+    "source_sha256": "582ef53c297627534853ec3a7f6b0d7362dbda43a58e95b1b25352c456bb160e",
+    "notebook_sha256": "0edaf15d5ba6ed6330e61020b67bbddbb94d6c8aefe3e9fa54cc927538c06038",
+    "source_report": "/home/nik/Desktop/Нейронные_сети_и_МО/Отчёты/docx/Лаб_03_Мальцев.docx",
+    "report": "/home/nik/Desktop/Нейронные_сети_и_МО/Лабораторные_работы/Lab_03/Отчет/Лаб_03_Мальцев.docx",
+    "report_sha256": "9dc52691079a1d7a5ec45dfc986fd0e5d63a64d64d03276458a8f94c7cc956a8",
+    "script": null,
+    "data_project": "/home/nik/Desktop/AILabs",
+    "changed_code_cells": [
+      5
+    ]
+  },
+  {
+    "lab": 4,
+    "title": "Линейные модели: метод ближайших соседей",
+    "original_lab": 3,
+    "source_notebook": "/home/nik/Desktop/AILabs/notebooks/lab03.ipynb",
+    "notebook": "/home/nik/Desktop/Нейронные_сети_и_МО/Лабораторные_работы/Lab_04/Ноутбуки/lab04.ipynb",
+    "source_sha256": "2bab1d108022c020143af3d1a68ff7cbba308028f1b4da9c0e89a76c7c00ce14",
+    "notebook_sha256": "8926f661a7ae6f5daa10f1c07fad5cc7c8bd0eb8fd7171fb26ed22fa731bf545",
+    "source_report": "/home/nik/Desktop/Нейронные_сети_и_МО/Отчёты/docx/Лаб_04_Мальцев.docx",
+    "report": "/home/nik/Desktop/Нейронные_сети_и_МО/Лабораторные_работы/Lab_04/Отчет/Лаб_04_Мальцев.docx",
+    "report_sha256": "21683e5a9e76ca5ecdcd0a4c2aa8a15a9df169358e04057e353642341db11f9b",
+    "script": null,
+    "data_project": "/home/nik/Desktop/AILabs",
+    "changed_code_cells": [
+      5
+    ]
+  },
+  {
+    "lab": 5,
+    "title": "Линейные модели: регрессия",
+    "original_lab": 6,
+    "source_notebook": "/home/nik/Desktop/AILabs/notebooks/lab06.ipynb",
+    "notebook": "/home/nik/Desktop/Нейронные_сети_и_МО/Лабораторные_работы/Lab_05/Ноутбуки/lab05.ipynb",
+    "source_sha256": "53e34e3c47714abf776be618070fd7fe87a85b62b5b086472f4fa41771ef35b9",
+    "notebook_sha256": "3ae44deb85b3d855b5684230da98a2457d6f78a233a04493e067ffc58ba40b74",
+    "source_report": "/home/nik/Desktop/Нейронные_сети_и_МО/Отчёты/docx/Лаб_05_Мальцев.docx",
+    "report": "/home/nik/Desktop/Нейронные_сети_и_МО/Лабораторные_работы/Lab_05/Отчет/Лаб_05_Мальцев.docx",
+    "report_sha256": "04e718983d7d6603f1d798f5a1a4536ca79ff5d843db4efd7c7a28f51fa69da4",
+    "script": null,
+    "data_project": "/home/nik/Desktop/AILabs",
+    "changed_code_cells": [
+      5
+    ]
+  },
+  {
+    "lab": 6,
+    "title": "Основы использования библиотеки PyTorch",
+    "original_lab": null,
+    "source_notebook": "/home/nik/Desktop/Нейронные_сети_и_МО/Практика/notebooks/lab06.ipynb",
+    "notebook": "/home/nik/Desktop/Нейронные_сети_и_МО/Лабораторные_работы/Lab_06/Ноутбуки/lab06.ipynb",
+    "source_sha256": "a7eff8c2002d92149b6045f6c38b34069ec3b4fdd45a7371e274b9069db5d4c2",
+    "notebook_sha256": "8d1fb874e5522c89e67b90a41755e6dae94dc8d6b1901f1c14ace71337e2d6cc",
+    "source_report": "/home/nik/Desktop/Нейронные_сети_и_МО/Отчёты/docx/Лаб_06_Мальцев.docx",
+    "report": "/home/nik/Desktop/Нейронные_сети_и_МО/Лабораторные_работы/Lab_06/Отчет/Лаб_06_Мальцев.docx",
+    "report_sha256": "f077f22005862423db61ea2e673af53a95eb94168a3a61e6067fde70d661bdd4",
+    "script": "/home/nik/Desktop/Нейронные_сети_и_МО/Лабораторные_работы/Lab_06/Ноутбуки/lab06.py",
+    "data_project": "/home/nik/Desktop/Нейронные_сети_и_МО/Практика",
+    "changed_code_cells": [
+      1,
+      2
+    ]
+  },
+  {
+    "lab": 7,
+    "title": "Разработка нейрона на PyTorch",
+    "original_lab": 14,
+    "source_notebook": "/home/nik/Desktop/AILabs/notebooks/lab14.ipynb",
+    "notebook": "/home/nik/Desktop/Нейронные_сети_и_МО/Лабораторные_работы/Lab_07/Ноутбуки/lab07.ipynb",
+    "source_sha256": "671ff789debfa3cdd440d18aa02573dcf9c3e6e61bccaafdc142dda855d65e3d",
+    "notebook_sha256": "f9d268848628df5093f9b330b5cc363893f9ccbad3351b187036b8a81d904e54",
+    "source_report": "/home/nik/Desktop/Нейронные_сети_и_МО/Отчёты/docx/Лаб_07_Мальцев.docx",
+    "report": "/home/nik/Desktop/Нейронные_сети_и_МО/Лабораторные_работы/Lab_07/Отчет/Лаб_07_Мальцев.docx",
+    "report_sha256": "2796a1d9d88fa3210e990acac856a4685162f70ea4dc122415c11f7e429ab2be",
+    "script": null,
+    "data_project": "/home/nik/Desktop/AILabs",
+    "changed_code_cells": [
+      7
+    ]
+  },
+  {
+    "lab": 8,
+    "title": "Архитектура многослойного персептрона",
+    "original_lab": 15,
+    "source_notebook": "/home/nik/Desktop/AILabs/notebooks/lab15.ipynb",
+    "notebook": "/home/nik/Desktop/Нейронные_сети_и_МО/Лабораторные_работы/Lab_08/Ноутбуки/lab08.ipynb",
+    "source_sha256": "f13f7a03e51f11acb2a86808d650d78f4d741eed711214ba9e28c86140f74262",
+    "notebook_sha256": "b6dbfb2780f4f1bdebadecb3b84bfdcde2ac104436ba81cae9304a478812889e",
+    "source_report": "/home/nik/Desktop/Нейронные_сети_и_МО/Отчёты/docx/Лаб_08_Мальцев.docx",
+    "report": "/home/nik/Desktop/Нейронные_сети_и_МО/Лабораторные_работы/Lab_08/Отчет/Лаб_08_Мальцев.docx",
+    "report_sha256": "17c40dc88c5e5c724c20a384deee02589af264e3388e720e103eccd2dda275d9",
+    "script": null,
+    "data_project": "/home/nik/Desktop/AILabs",
+    "changed_code_cells": [
+      7
+    ]
+  },
+  {
+    "lab": 9,
+    "title": "Использование многослойного персептрона в задаче классификации",
+    "original_lab": 16,
+    "source_notebook": "/home/nik/Desktop/AILabs/notebooks/lab16.ipynb",
+    "notebook": "/home/nik/Desktop/Нейронные_сети_и_МО/Лабораторные_работы/Lab_09/Ноутбуки/lab09.ipynb",
+    "source_sha256": "9bb83fd76e4800d99c5764a0ede315366987f279629f7ac9a8fd95aefe8d2c56",
+    "notebook_sha256": "1d248ae9e1edd1c66cceced435122fc0de290c7dbdb8b828af70d512c3cab252",
+    "source_report": "/home/nik/Desktop/Нейронные_сети_и_МО/Отчёты/docx/Лаб_09_Мальцев.docx",
+    "report": "/home/nik/Desktop/Нейронные_сети_и_МО/Лабораторные_работы/Lab_09/Отчет/Лаб_09_Мальцев.docx",
+    "report_sha256": "0a2580253295423b3c2b63c861872d522225fc0f25e2f1c5a495d231e4b660dd",
+    "script": null,
+    "data_project": "/home/nik/Desktop/AILabs",
+    "changed_code_cells": [
+      7
+    ]
+  },
+  {
+    "lab": 10,
+    "title": "Свёрточная нейронная сеть",
+    "original_lab": 17,
+    "source_notebook": "/home/nik/Desktop/AILabs/notebooks/lab17.ipynb",
+    "notebook": "/home/nik/Desktop/Нейронные_сети_и_МО/Лабораторные_работы/Lab_10/Ноутбуки/lab10.ipynb",
+    "source_sha256": "c4c7cc4c0f8db3af36c8940d7d121157d3bccdc9eb4bf2886039871d8c435e2b",
+    "notebook_sha256": "a95dc3279da6c893f67f0cc343a66e3dc91dcf69b7e94d8c2bc3cacc48ecfade",
+    "source_report": "/home/nik/Desktop/Нейронные_сети_и_МО/Отчёты/docx/Лаб_10_Мальцев.docx",
+    "report": "/home/nik/Desktop/Нейронные_сети_и_МО/Лабораторные_работы/Lab_10/Отчет/Лаб_10_Мальцев.docx",
+    "report_sha256": "8d9afd8119f7b45e22cf2b82ebf5a043aa57d4653062f977300f9161c6463493",
+    "script": null,
+    "data_project": "/home/nik/Desktop/AILabs",
+    "changed_code_cells": [
+      7
+    ]
+  }
+]

@@ -1,0 +1,28 @@
+# Local Python and editor files
+.venv/
+.conda/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.vscode/
+.DS_Store
+Thumbs.db
+~$*
+.~*
+
+# Datasets stay outside the repository
+data/
+datasets/
+**/data/
+**/datasets/
+*.parquet
+*.zip
+*.gz
+
+# Generated results are recreated by notebooks
+**/Результаты/*
+!Lab_01/Ноутбуки/Результаты/selected_case.json
+*.pt
+*.pth
+*.joblib
+*.npz

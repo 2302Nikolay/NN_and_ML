@@ -1,0 +1,12 @@
+{
+  "repo_id": "phamquiluan/RCAEval",
+  "revision": "afeacb11bcc94dadfd1c8f483ee4377b2b8b614e",
+  "case": "re2ob_checkoutservice_cpu_1",
+  "root_cause_service": "checkoutservice",
+  "fault": "cpu",
+  "sha256": {
+    "cases.parquet": "c49a288920dbba2e8e724679a14636d5c7eb2b45426bba14007ef79a6c0ab1bb",
+    "re2ob_checkoutservice_cpu_1/metrics.parquet": "f46b3d354b234e37c424f54a005329b61aac83d15dcdd46b5642e55f390ab25a",
+    "re2ob_checkoutservice_cpu_1/inject_time.txt": "c17fcaa1047c07738176849000c1b88e1f0ddda57a2a73a42ab0c8c58c83e0a3"
+  }
+}
